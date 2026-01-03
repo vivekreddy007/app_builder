@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+
+# Environment variables (IMPORTANT)
+.env
+.env.*
+
+# AI-generated output (IMPORTANT)
+generated_project/
+
+# LangGraph / agent temp files
+.coder_state.json
+
+# OS / editor junk
+.DS_Store
+.idea/
+.vscode/
+
